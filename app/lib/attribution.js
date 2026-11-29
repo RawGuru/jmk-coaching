@@ -3,7 +3,7 @@
 // then attached to every form submission so leads carry their source.
 
 const KEY = "jmk_attribution";
-const UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "gclid", "fbclid", "msclkid"];
+const UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "gclid", "gbraid", "wbraid", "fbclid", "msclkid"];
 
 export function captureAttribution() {
   if (typeof window === "undefined") return;
