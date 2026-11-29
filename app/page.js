@@ -7,12 +7,12 @@ import { pageMeta } from "./lib/meta";
 export const metadata = pageMeta({
   title: "Jon-Michael Kerestes | Personal Coaching on Movement, Habits, and Skill",
   description:
-    "Personal coaching on movement, food habits, physical skill, and self-defense with a former Olympic Training Center judoka and Air Force Academy wrestler. The approach follows your actual situation, not a predetermined program.",
+    "Personal coaching on movement, food habits, physical skill, and self-defense with a US Olympic Training Center athlete ’98–’00 and Air Force Academy wrestler. The approach follows your actual situation, not a predetermined program.",
   path: "/",
 });
 
 const CREDENTIALS =
-  "Olympic Training Center resident athlete · Ranked sixth in the country in judo · Air Force Academy wrestler · Coaching since 2004";
+  "US Olympic Training Center athlete ’98–’00 · Ranked sixth in the country in judo · Air Force Academy wrestler · Coaching since 2004";
 
 export default function Home() {
   const videoUrl = process.env.NEXT_PUBLIC_VIDEO_URL;
@@ -155,7 +155,7 @@ export default function Home() {
           <div className="measure">
             <h2 className="h2 serif" style={{ marginBottom: "1.75rem" }}>Who I am.</h2>
             <p className="body-text" style={{ marginBottom: "1.5rem" }}>
-              I spent three years training judo as a resident athlete at the Olympic Training Center,
+              I trained in judo as a US Olympic Training Center athlete from 1998 to 2000,
               was ranked sixth in the United States, wrestled at the Air Force Academy, and served as
               an Air Force captain. I&rsquo;ve coached since 2004. That experience has given me
               practical tools for teaching physical skill and an enduring interest in how individual

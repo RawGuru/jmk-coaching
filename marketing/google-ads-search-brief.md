@@ -74,20 +74,20 @@ become, job, jobs, app, pepper spray, keychain, gun, weapon, cheap, near
 
 **Headlines** (≤30 chars each):
 - Private Self-Defense Intensive
-- You Feel Unsafe. I Fix That.
-- Olympic Training Center Coach
+- Learn Practical Self-Defense
+- Nationally Ranked Judoka
 - 3 Days In Person, Then a Year
 - Adults Who Were Never Taught
 - Apply for the Program
 
 **Descriptions** (≤90 chars each):
-- Three days in person with an Olympic-level judoka, then a month of coached drills.
-- For adults who feel unsafe and were never taught. Assessed first, then guided fast.
+- Three days of private instruction with a nationally ranked judoka, then coached drills.
+- Learn from the beginning with instruction adapted to your experience and abilities.
 
-> **Policy flag:** Google may disapprove ad copy that implies guaranteed personal safety.
-> "You Feel Unsafe. I Fix That." risks this. The live landing page deliberately avoids
-> guarantees ("You practice until you can…"). Have a softer backup headline ready, e.g.
-> "You Feel Unsafe. Let's Change That." to swap in if the ad is disapproved.
+> **Copy standard:** Describe the instruction, practice, and support provided. Avoid
+> promising personal safety, fear elimination, or mastery on a fixed timeline.
+> The proposed ads and revised landing-page copy follow this standard. Platform approval
+> remains unverified until the campaign is reviewed.
 
 ---
 

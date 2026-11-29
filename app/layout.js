@@ -7,7 +7,7 @@ import Attribution from "./components/Attribution";
 import { SITE_URL } from "./lib/meta";
 
 const DESCRIPTION =
-  "Private coaching from a former Olympic Training Center resident athlete, ranked sixth in the country in judo. Tell him what you want to change and by when; each morning he reads the few numbers that matter and tells you what to keep, change, and watch. Four people at a time.";
+  "Private coaching from a US Olympic Training Center athlete ’98–’00, ranked sixth in the country in judo. Tell him what you want to change and by when; each morning he reads the few numbers that matter and tells you what to keep, change, and watch. Four people at a time.";
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
