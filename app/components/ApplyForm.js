@@ -139,7 +139,7 @@ export default function ApplyForm({ defaultProgram } = {}) {
           {PROGRAMS.map((p) => (
             <label key={p.value} className={`chip${form.program === p.value ? " sel" : ""}`}>
               <input type="radio" name="program" value={p.value} className="visually-hidden"
-                checked={form.program === p.value} onChange={(e) => set("program", e.target.value)} required />
+                checked={form.program === p.value} onChange={() => setForm((prev) => ({ ...prev, program: p.value, consent: false }))} required />
               {p.value}
             </label>
           ))}
