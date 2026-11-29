@@ -75,7 +75,7 @@ become, job, jobs, app, pepper spray, keychain, gun, weapon, cheap, near
 **Headlines** (≤30 chars each):
 - Private Self-Defense Intensive
 - You Feel Unsafe. I Fix That.
-- Olympic Training Center Coach
+- Nationally Ranked Judoka
 - 3 Days In Person, Then a Year
 - Adults Who Were Never Taught
 - Apply for the Program

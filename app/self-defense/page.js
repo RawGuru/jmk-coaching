@@ -5,12 +5,12 @@ import { pageMeta } from "../lib/meta";
 export const metadata = pageMeta({
   title: "Self-Defense From Zero | Jon-Michael Kerestes",
   description:
-    "For adults who feel unsafe and were never taught anything. Three days in person with a former Olympic Training Center athlete and Air Force Academy wrestler, then a month of coached drills and a year of support.",
+    "For adults who feel unsafe and were never taught anything. Three days in person with a US Olympic Training Center athlete ’98–’00 and Air Force Academy wrestler, then a month of coached drills and a year of support.",
   path: "/self-defense",
 });
 
 const CREDENTIALS =
-  "Olympic Training Center resident athlete · Ranked sixth in the country in judo · Air Force Academy wrestler · Coaching since 2004";
+  "US Olympic Training Center athlete ’98–’00 · Ranked sixth in the country in judo · Air Force Academy wrestler · Coaching since 2004";
 
 export default function SelfDefense() {
   return (
