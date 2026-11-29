@@ -99,6 +99,10 @@ export default function Services() {
             Prices shown are set. Everything marked &ldquo;Ask for a proposal&rdquo; is scoped to you
             before any number is quoted.
           </p>
+          <p className="crosslink" style={{ marginTop: "1.25rem" }}>
+            Not sure which fits, or what happens after you apply?{" "}
+            <Link href="/questions">Read the questions people ask.</Link>
+          </p>
         </section>
       </Fade>
     </>

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Fade from "../components/Fade";
 import CallConversion from "../components/CallConversion";
 import { pageMeta } from "../lib/meta";
@@ -24,6 +25,11 @@ export default function Call() {
             few proposed times for a short call: what you want, whether this format fits, and whether
             I am the right person. If it is not the right fit, I will tell you that too. The plan is
             built after you decide, not on the call.
+          </p>
+          <p className="crosslink" style={{ marginTop: "2rem" }}>
+            While you wait, you can{" "}
+            <Link href="/questions">read the questions people ask</Link> or{" "}
+            <Link href="/services">see the ways to work together</Link>.
           </p>
         </div>
       </Fade>

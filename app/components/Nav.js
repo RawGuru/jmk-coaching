@@ -7,6 +7,7 @@ export default function Nav() {
       <nav className="navlinks">
         <Link href="/services">Services</Link>
         <Link href="/self-defense">Self-defense</Link>
+        <Link href="/questions">Questions</Link>
         <Link href="/apply">Apply</Link>
       </nav>
     </header>
