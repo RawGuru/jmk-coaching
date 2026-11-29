@@ -1,20 +1,8 @@
 # First acquisition test
 
-The strongest sales precedent is J’s reported $10,000 coaching client from a Craigslist inquiry and short call. The archived Thumbtack review by Alex S. independently describes buying a private multi-day intensive. Neither establishes current volume or a sale of the $15,000 self-defense offer. Use the private-month listing below to reproduce the known path. Keep its results separate from the paid Search pilot. Marketplace buyers also compare ordinary classes and hourly lessons. Nationwide Search earns a bounded test because J can travel and price can qualify the click. No audience-size, CPC or sales forecast has been obtained from this Ads account.
+Founder direction, November 28, 2026: Craigslist is excluded from acquisition work. The historical sale through that channel establishes prior willingness to pay, not present-day channel viability. Retire the unpublished classified listing; no posting, fee, inbox setup, or further Craigslist research.
 
-## Pittsburgh Craigslist listing draft
-
-Placement: Pittsburgh services, lessons & tutoring. Single placement. Confirm fee in the posting flow before publication. Do not pay or post until authorized.
-
-~~~text
-Private one-to-one coaching in Pittsburgh — the private month
-
-What would you like to be able to do a month from now? I work individually with people on movement, physical skills and the habits they want to change. Tell me what you’ve already tried and where it stops working. That gives us somewhere specific to start.
-
-I’m Jon-Michael Kerestes. I’ve coached since 2004, wrestled at the Air Force Academy and ranked sixth nationally in judo. The private month is $10,000 and includes a year of follow-up. I read each application myself. If the work fits, I’ll send a few times for a short conversation.
-
-https://www.jmkerestes.com/apply?program=private&utm_source=craigslist&utm_medium=classified&utm_campaign=pittsburgh_private_month_01
-~~~
+The next execution target is the single proposed Google Search pilot below. Obtain current account-level demand and cost evidence before activation. Preserve the $10,000 private month and $15,000 plus travel self-defense offer; prioritize demonstrated current buyer intent rather than historical channel success. No audience-size, CPC or sales forecast has yet been obtained from the Ads account.
 
 ## Google Search pilot setup
 
