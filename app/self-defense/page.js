@@ -5,7 +5,7 @@ import { pageMeta } from "../lib/meta";
 export const metadata = pageMeta({
   title: "Self-Defense From Zero | Jon-Michael Kerestes",
   description:
-    "For adults who feel unsafe and were never taught anything. Three days in person with a US Olympic Training Center athlete ’98–’00 and Air Force Academy wrestler, then a month of coached drills and a year of support.",
+    "Private self-defense coaching for adults starting from the beginning. Three days in person with a US Olympic Training Center athlete ’98–’00 and Air Force Academy wrestler, then a month of coached drills and a year of support.",
   path: "/self-defense",
 });
 
@@ -25,17 +25,15 @@ export default function SelfDefense() {
           </Fade>
           <Fade delay={80}>
             <h1 className="title serif" style={{ marginBottom: "1.75rem" }}>
-              You feel unsafe. I know exactly how to change that.
+              Learn what to do when someone threatens your safety.
             </h1>
           </Fade>
           <Fade delay={140}>
             <p className="lead">
-              I start by finding out where you actually are: your body, your health, what you are
-              afraid of, and what you would do today if someone grabbed you. Then I guide you,
-              quickly, to use your body in ways you never have, until being in public stops feeling
-              like a risk. The people who come to me for this are adults who were never taught
-              anything, are more afraid than they admit, and are not in the shape they want to be.
-              That is the starting point I know best.
+              I start with your body, your experience, and the situations that concern you. We work
+              together on recognizing danger, creating distance, getting away, and using your body
+              when someone grabs or pushes you. I teach at a pace suited to your abilities, so you
+              can develop practical skills and a clearer sense of what you can do.
             </p>
           </Fade>
         </div>
@@ -46,8 +44,9 @@ export default function SelfDefense() {
         <section className="section">
           <h2 className="h2 serif" style={{ marginBottom: "1.75rem" }}>Who this is for.</h2>
           <p className="body-text measure">
-            Adults who were never taught anything. Someone who travels alone. Someone living alone for
-            the first time in years. A family after a break-in. Anyone who wants this handled.
+            Adults who want to learn self-defense from the beginning. Someone who travels alone,
+            someone living independently, or a family who wants to feel better prepared. The training
+            is adapted to your experience and physical abilities.
           </p>
         </section>
       </Fade>
@@ -57,12 +56,13 @@ export default function SelfDefense() {
         <section className="section">
           <h2 className="h2 serif" style={{ marginBottom: "1.75rem" }}>What happens.</h2>
           <p className="body-text measure">
-            The first day I assess what your body can do now and what you do when you are grabbed,
-            pushed, or put on the ground. By the end of the three days you know what to do in the
-            moments you have been afraid of: the grab, the shove, being on the ground, someone in your
-            space who will not leave. Over the month we make it automatic with short daily drills, and
-            you get stronger and steadier along the way. After that, I am a video away for the rest of
-            the year.
+            On the first day I assess your movement and how you respond to controlled exercises.
+            Over three days we practice ways to respond to a grab, a shove, being on the ground,
+            and unwanted proximity. We work on creating space and getting to safety. During the
+            first month, short daily drills and my video feedback help you refine and retain what
+            you learn. I remain available for guidance for the rest of the year. The aim is greater
+            preparedness, practical skill, and confidence. Real situations are unpredictable, and
+            training cannot guarantee safety.
           </p>
         </section>
       </Fade>
