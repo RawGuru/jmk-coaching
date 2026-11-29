@@ -53,12 +53,12 @@ export default function Home() {
             </Fade>
             <Fade delay={260}>
               <div style={{ display: "flex", flexWrap: "wrap", gap: "1.25rem", alignItems: "center" }}>
-                <a href="#useful-question" className="btn">A useful question</a>
-                <Link href="/services" className="crosslink">
+                <Link href="/services" className="btn">Ways to work together</Link>
+                <a href="#useful-question" className="crosslink">
                   <span style={{ borderBottom: "1px solid var(--clay)", color: "var(--clay)" }}>
-                    Ways to work together
+                    Or start with a useful question
                   </span>
-                </Link>
+                </a>
               </div>
             </Fade>
           </div>

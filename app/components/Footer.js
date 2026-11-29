@@ -8,6 +8,7 @@ export default function Footer() {
         <Link href="/self-defense">Self-defense</Link>
         <Link href="/in-person">In person</Link>
         <Link href="/reviews">Reviews</Link>
+        <Link href="/questions">Questions</Link>
         <Link href="/apply">Apply</Link>
       </nav>
       <div className="footer-meta">

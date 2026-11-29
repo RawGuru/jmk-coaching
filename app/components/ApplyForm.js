@@ -52,8 +52,8 @@ const PROGRAMS = [
 ];
 
 const QUESTIONS = [
-  { id: "goal", label: "What do you want to be different, and by when?" },
-  { id: "driving", label: "What is driving this right now?" },
+  { id: "goal", label: "What do you want to be different, and by when?", required: true },
+  { id: "driving", label: "What is driving this right now? (Optional)", required: false },
 ];
 
 const FORMATS = ["Remote", "In person", "Either"];
@@ -139,7 +139,7 @@ export default function ApplyForm({ defaultProgram } = {}) {
           {PROGRAMS.map((p) => (
             <label key={p.value} className={`chip${form.program === p.value ? " sel" : ""}`}>
               <input type="radio" name="program" value={p.value} className="visually-hidden"
-                checked={form.program === p.value} onChange={(e) => set("program", e.target.value)} required />
+                checked={form.program === p.value} onChange={() => setForm((prev) => ({ ...prev, program: p.value, consent: false }))} required />
               {p.value}
             </label>
           ))}
@@ -179,7 +179,7 @@ export default function ApplyForm({ defaultProgram } = {}) {
         <div key={q.id} className="field">
           <label className="field-label" htmlFor={q.id}>{q.label}</label>
           <textarea className="input" id={q.id} name={q.id} rows={3} placeholder="Write here"
-            value={form[q.id]} onChange={(e) => set(q.id, e.target.value)} required />
+            value={form[q.id]} onChange={(e) => set(q.id, e.target.value)} required={q.required} />
         </div>
       ))}
 
@@ -202,7 +202,8 @@ export default function ApplyForm({ defaultProgram } = {}) {
           </p>
         )}
         <p style={{ marginTop: "1.25rem", fontSize: "0.78rem", color: "var(--faint)" }}>
-          I read every application personally.
+          I read every application personally. There is no cost and no obligation to apply, and
+          nothing is charged until you decide to start.
         </p>
       </div>
     </form>

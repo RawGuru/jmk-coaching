@@ -144,6 +144,43 @@ distinct (async-only vs full relationship). No further objective copy defects fo
 
 ---
 
+## Client-acquisition pass (2026-11-28) — branch `improve/client-acquisition-20261128`, NOT merged
+
+Isolated branch. Nothing pushed to main; production untouched; no money spent; no prices changed;
+philosophy, voice (no em dashes, no promised outcomes), and the service menu all preserved.
+
+**Most consequential weaknesses found (prospective-client view):**
+1. **No objection handling.** A stranger deciding on a $10k–$15k purchase had nowhere to get the
+   obvious questions answered (what happens after I apply, remote vs in person, what it costs, who
+   it is not for, do you guarantee results). Highest-leverage gap. → FIXED with a new `/questions`
+   page built only from facts already stated elsewhere, plus FAQPage JSON-LD for search rich results.
+   Linked in nav, footer, `/services`, `/call`, and the sitemap.
+2. **Homepage buried the path to hire.** The hero's primary button jumped deeper into philosophy
+   (`#useful-question`); the path to the offer was a secondary text link. → Primary CTA is now
+   "Ways to work together" → `/services`; the philosophical prompt stays as the secondary link.
+3. **Application friction + weak reassurance.** Two required essays and no stated no-obligation. →
+   Second essay ("What is driving this right now?") is now optional; added "no cost and no obligation
+   to apply, nothing charged until you decide to start" near submit. First essay still required
+   (keeps the "I read every application" filter).
+4. **Credibility (reviews don't match the premium offers)** — still an OWNER action (verbatim recent
+   reviews for the $10k month / self-defense / virtual). Deliberately did NOT add self-serving
+   Review/AggregateRating JSON-LD: Google disallows it on your own site and it risks a manual action.
+
+**Tested here:** `npm run build` clean (16 routes, +1 for `/questions`); `npm run lint` clean (only
+the pre-existing `<img>` warning). Prod server on :3100 with a mock Formspree endpoint on :9999:
+all 5 key routes 200; `/questions` renders the FAQ + FAQPage JSON-LD in SSR; nav/footer carry the
+Questions link; homepage primary CTA updated; `/apply?program=virtual` still preselects (radio
+`checked` in SSR); `goal` still `required`, `driving` no longer `required`; the exact application
+payload with `driving` empty POSTs to the mock and returns 200 (the condition that redirects to
+`/call`). Full browser submit→redirect was E2E-verified in prior rounds and this diff does not touch
+that logic. No live Formspree submission and no conversion fired (would create real leads).
+
+**Still needs owner authorization (unchanged boundaries):** merge/publish this branch; set Vercel
+env vars (`NEXT_PUBLIC_GOOGLE_TAG_ID`, `NEXT_PUBLIC_GOOGLE_ADS_CONVERSION`); approve/un-pause the
+$300 Google Ads test; supply verbatim premium-relevant reviews; decide prices for the four
+"Ask for a proposal" tiers; turn on the Formspree autoresponder; provide a real contact email/booking
+link if one should appear on the site.
+
 ## Stage status
 
 - [x] **Stage 1 — Audit.** No `City pages for the February in-person month` commit exists; no `lib/cities.ts`/`app/in` → build In-Person Availability from scratch. No CLAUDE.md. Vercel CLI not installed (cannot read/set env vars from here). Existing: Person JSON-LD, sitemap, robots, Vercel Analytics, env-gated Google tag + conversion (`app/components/GoogleTag.js`, `app/lib/conversion.js` [reconciled with a parallel session's commit 3eb3f86], `CallConversion`), Formspree form, /apply + /self-defense (form now on both), /call /group /self-run funnel pages (noindex).
