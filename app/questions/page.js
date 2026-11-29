@@ -10,7 +10,7 @@ export const metadata = pageMeta({
 });
 
 // Honest answers built only from what the rest of the site already states.
-// No new promises, no outcomes, no prices beyond the two that are set.
+// Discuss fees privately after understanding the prospective client's situation.
 const QA = [
   {
     q: "What happens after I apply?",
@@ -26,7 +26,7 @@ const QA = [
   },
   {
     q: "What does it cost?",
-    a: "The private month is $10,000, with the year of follow-up included. Self-defense from zero is $15,000 plus travel, and families can ask. The other ways of working, from a single question to ongoing remote guidance to in-person intensives, are scoped and priced for you before anything begins. Nothing is charged until you decide to start.",
+    a: "We start with what you want to accomplish and how we might work together. I discuss the scope and fee with you personally before you decide whether to begin. There is no cost to apply or have that initial conversation.",
   },
   {
     q: "Why only four people at a time in the private month?",

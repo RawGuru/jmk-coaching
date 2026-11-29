@@ -38,7 +38,7 @@ const SERVICES = [
     title: "The private month.",
     body:
       "My daily attention, for a month, then a year within reach. One hour on day one builds your plan from what you want and where you are. Every morning you send the two or three things that matter and get back what to keep, what to change, and what to watch. Live conversations twice a week, a written review every Friday, and on day thirty a written plan you can run yourself, with a year of follow-up included. I take four people at a time.",
-    price: "$10,000 for the month, with the year of follow-up included.",
+    price: "Ask for a proposal",
     cta: "Apply",
     href: "/apply?program=private",
   },
@@ -54,7 +54,7 @@ const SERVICES = [
     title: "Self-defense from zero.",
     body:
       "For adults who were never taught, and feel it. Three days in person to build real, usable skill from nothing, then a month of short daily drills I review on video, and a year of support after. The work is realistic about raising your preparedness and your confidence. It is not a promise of safety and not a martial-arts belt path.",
-    price: "$15,000 plus travel. Families, ask.",
+    price: "Ask for a proposal",
     cta: "See self-defense",
     href: "/self-defense",
   },
@@ -96,8 +96,7 @@ export default function Services() {
             })}
           </div>
           <p className="proof" style={{ marginTop: "2rem" }}>
-            Prices shown are set. Everything marked &ldquo;Ask for a proposal&rdquo; is scoped to you
-            before any number is quoted.
+            We discuss what you want, the scope of the work, and the fee before you decide to begin.
           </p>
           <p className="crosslink" style={{ marginTop: "1.25rem" }}>
             Not sure which fits, or what happens after you apply?{" "}

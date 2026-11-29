@@ -10,20 +10,20 @@ import { getAttribution } from "../lib/attribution";
 // Each option carries an `interest` label (PREMIUM | SMALLER | NOT SURE). The
 // label is for sorting and the email subject only — it is a service-interest
 // tag, not a decision about who gets a call. `consent` is the price-fit
-// acknowledgment the applicant ticks: an exact price where one is set, and an
-// honest "scoped and priced before we begin" where none is published yet.
+// acknowledgment of paid work. Discuss the scope and fee privately before
+// any commitment; keep exact prices out of the public form.
 const PROGRAMS = [
   {
     value: "The private month",
     param: "private",
     interest: "PREMIUM",
-    consent: "I understand the private month is $10,000, with the year of follow-up included.",
+    consent: "I understand the private month is paid coaching, with scope and pricing agreed before we begin.",
   },
   {
     value: "Self-defense from zero",
     param: "self-defense",
     interest: "PREMIUM",
-    consent: "I understand the self-defense month is $15,000 plus travel.",
+    consent: "I understand self-defense is paid individual instruction, with scope and pricing agreed before we begin.",
   },
   {
     value: "A single question, answered",

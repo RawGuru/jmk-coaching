@@ -73,8 +73,8 @@ export default function SelfDefense() {
           <p className="body-text measure" style={{ marginBottom: "2rem" }}>
             Three days together in person, where you live or in Pittsburgh. Then I stay with you:
             daily drills I review on video through the first month, and for the rest of the year you
-            send me a video whenever something feels uncertain and I answer within a day. $15,000 plus
-            travel. Families, ask.
+            send me a video whenever something feels uncertain and I answer within a day. We discuss the
+            scope, travel arrangements, and fee together before you decide to begin. Families are welcome to inquire.
           </p>
           <a href="#apply-form" className="btn">Apply</a>
         </section>

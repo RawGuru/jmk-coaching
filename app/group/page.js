@@ -19,7 +19,7 @@ export default function Group() {
           </h1>
           <p className="lead" style={{ marginBottom: "2rem" }}>
             The same daily plan and daily adjustments, one live hour with me each week, the
-            group&rsquo;s questions answered together. Ten seats per month. $2,500.
+            group&rsquo;s questions answered together. Ten seats per month.
           </p>
           {paymentUrl ? (
             <a href={paymentUrl} className="btn" target="_blank" rel="noopener noreferrer">

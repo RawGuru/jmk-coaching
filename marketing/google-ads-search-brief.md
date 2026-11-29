@@ -1,5 +1,7 @@
 # Google Ads — Search campaign brief
 
+> Superseded by `acquisition-pilot.md` and `search-pilot-assets.csv`. Founder policy: discuss fees privately; public pages, application forms and ads must contain no quoted service prices. Historical assumptions below are not instructions to publish prices.
+
 **Advertiser:** Jon-Michael Kerestes — private coaching
 **Site:** https://www.jmkerestes.com
 **Landing page:** https://www.jmkerestes.com/self-defense
@@ -142,8 +144,7 @@ link, or use a booking tool that requires approval before a slot is confirmed.
 
 ### Honest risk to flag up front
 $300 is a **signal test, not a statistically meaningful one.** With clicks likely $6–15+, $300 buys
-roughly **20–50 clicks**, and with a `$15,000 plus travel` price on the landing page the expected
-volume is roughly **0–3 applications**. A "fail" at this budget is at least as likely to mean "sample
+roughly **20–50 clicks** under the stated assumptions. Application volume is unknown until actual delivery. A "fail" at this budget is at least as likely to mean "sample
 too small" as "bad setup." The honest purpose of $300 is to confirm the plumbing works (ads serve,
 clicks land, the form is reachable, a conversion registers) and to read the first search-terms data,
 not to prove or disprove the offer. Decide whether to continue based on cost-per-click and search-term
