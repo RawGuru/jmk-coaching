@@ -18,7 +18,7 @@ export default function SelfRun() {
             The program, on your own schedule.
           </h1>
           <p className="lead" style={{ marginBottom: "2.25rem" }}>
-            Every day&rsquo;s plan and every explanation, recorded. $400. Recorded during the first
+            Every day&rsquo;s plan and every explanation, recorded. Recorded during the first
             group. Join the list and you will be told the day it opens.
           </p>
         </div>
