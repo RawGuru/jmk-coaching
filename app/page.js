@@ -25,7 +25,7 @@ export default function Home() {
           <div className="measure">
             <Fade>
               <div className="eyebrow" style={{ letterSpacing: "0.12em", lineHeight: 1.6, marginBottom: "1.75rem" }}>
-                {CREDENTIALS}
+                Personal coaching · Movement, habits and physical skill
               </div>
             </Fade>
             <Fade delay={80}>
@@ -35,20 +35,16 @@ export default function Home() {
             </Fade>
             <Fade delay={140}>
               <p className="lead" style={{ marginBottom: "1.5rem" }}>
-                Wanting a result and wanting the life that produces it are different things. Someone
-                can sincerely want to be stronger and dread every workout. Someone can want to eat
-                differently and experience every meal as another set of rules. Someone else may simply
-                want an experienced person to take charge of decisions for a while. These are different
-                situations, and they deserve different approaches.
+                Wanting a result and wanting the life that produces it are different things. You may
+                want to become stronger, change the way you eat, learn a physical skill, or feel
+                better prepared in an unfamiliar situation.
               </p>
             </Fade>
             <Fade delay={200}>
               <p className="body-text" style={{ marginBottom: "2.25rem" }}>
-                I work personally with people on movement, food habits, physical skill, self-defense,
-                and the ways their days actually feel. Sometimes the useful work is discipline and
-                direction. Sometimes it is discovering how an activity can become something worth
-                returning to. The question is what matters for the person in front of me, and what we
-                learn by trying.
+                I work with you personally. We start with what you want and what happens when you
+                try. I help you find the part that needs attention, decide what to change first,
+                and adjust the work as we learn from your experience.
               </p>
             </Fade>
             <Fade delay={260}>
@@ -56,11 +52,12 @@ export default function Home() {
                 <Link href="/services" className="btn">Ways to work together</Link>
                 <a href="#useful-question" className="crosslink">
                   <span style={{ borderBottom: "1px solid var(--clay)", color: "var(--clay)" }}>
-                    Or start with a useful question
+                    Try a practical exercise
                   </span>
                 </a>
               </div>
             </Fade>
+            <p className="proof hero-credentials">{CREDENTIALS}</p>
           </div>
           <img className="hero-photo" src="/jon-michael.jpg" alt="Jon-Michael Kerestes" />
         </div>
@@ -87,20 +84,36 @@ export default function Home() {
       <Fade>
         <section className="section" id="useful-question">
           <div className="measure">
-            <h2 className="h2 serif" style={{ marginBottom: "1.75rem" }}>
-              Before demanding more willpower, examine what you are asking it to overcome.
+            <p className="eyebrow">Something you can use today</p>
+            <h2 className="h2 serif" style={{ marginBottom: "1.25rem" }}>
+              Find the part you can change.
             </h2>
             <p className="body-text" style={{ marginBottom: "1.5rem" }}>
-              Choose one thing you intend to do but keep resisting. Ask what, exactly, you resist: the
-              activity, its intensity, the time, the place, the company, or the feeling that you are
-              being graded? Those are different problems. Change one condition and notice whether you
-              want to return tomorrow. You have tested something more useful than whether you can force
-              yourself through another day.
+              Choose one thing you would like to do more often or do better. Think of the last time
+              you tried. Write down what you intended to do, what actually happened, and the first
+              point at which you had difficulty.
             </p>
-            <p className="body-text">
-              Some valuable things remain difficult, and some commitments need discipline. But before
-              prescribing more of it, find out whether the struggle is necessary. Keep the distinction
-              even if we never meet.
+            <div className="practice-panel">
+              <h3 className="practice-heading serif">What made it difficult?</h3>
+              <p className="body-text">
+                If you struggle to get into the starting position of a movement, try practicing the
+                missing part on its own within a comfortable range. If you dread your next workout
+                because the last one left you exhausted, try an easier or shorter session and see how
+                you feel afterward. Each situation calls for a different change.
+              </p>
+              <h3 className="practice-heading serif">Change one thing and try again.</h3>
+              <p className="body-text">
+                Keep the rest of the situation as similar as you can. Notice what becomes easier,
+                what remains difficult, and whether you want to return. Write down what you learned
+                before deciding what to change next.
+              </p>
+            </div>
+            <p className="body-text" style={{ marginTop: "1.5rem" }}>
+              You have turned a general difficulty into a specific question. That is a useful place
+              to begin, whether you keep working on it yourself or we look at it together.
+            </p>
+            <p className="crosslink" style={{ marginTop: "1.25rem" }}>
+              <Link href="/apply?program=question">Ask about working through a specific question with me.</Link>
             </p>
           </div>
         </section>
@@ -114,11 +127,10 @@ export default function Home() {
               What working together can look like.
             </h2>
             <p className="body-text" style={{ marginBottom: "1.5rem" }}>
-              It may be one considered response to a question, a continuing exchange of voice or video
-              messages, regular private conversations, or concentrated work together in person. If you
-              want me to set the structure and make the next decisions, we can work that way. If you
-              want to investigate and choose together, we can work that way too. The form of the
-              relationship follows what we discover about your situation.
+              Bring one specific problem for a considered response, or work with me over time through
+              voice and video messages, regular private conversations, or concentrated work in person.
+              The amount of guidance and structure we put in place depends on what you want and
+              what would help you move toward it.
             </p>
             <p className="body-text">
               That can mean practical self-defense from the beginning, hands-on physical instruction,
@@ -137,7 +149,8 @@ export default function Home() {
       {/* SECTION 4b — testimonials */}
       <Fade>
         <section className="section">
-          <h2 className="h2 serif" style={{ marginBottom: "2rem" }}>What clients say.</h2>
+          <h2 className="h2 serif" style={{ marginBottom: "0.75rem" }}>What past clients say.</h2>
+          <p className="proof" style={{ marginBottom: "1.5rem" }}>Experiences from earlier individual training and coaching.</p>
           <Testimonials reviews={reviews.filter((r) => featuredAuthors.includes(r.author))} />
           <p style={{ marginTop: "2rem" }}>
             <Link href="/reviews" className="crosslink">
@@ -162,9 +175,8 @@ export default function Home() {
               people learn, make choices, build habits, and discover what they enjoy doing.
             </p>
             <p className="body-text">
-              I don&rsquo;t assume I know what matters to you before we speak. I can bring attention,
-              experience, observation, instruction, and direct guidance. We find out what those can
-              contribute by engaging with your actual situation.
+              I bring that experience to the particular person I work with. We establish what
+              matters to you and use observation, instruction, and practice to find a useful way forward.
             </p>
           </div>
         </section>
@@ -178,8 +190,9 @@ export default function Home() {
               A conversation can be the beginning.
             </h2>
             <p className="lead" style={{ marginBottom: "2.25rem" }}>
-              Tell me what you&rsquo;re curious about, working toward, or trying to understand. If
-              working together looks promising, we&rsquo;ll find a useful way to begin.
+              Tell me what you want to do, learn, or change. If working together looks promising,
+              we can discuss the right kind of help and the fee privately. There is no cost or
+              obligation to apply.
             </p>
             <Link href="/apply?program=not-sure" className="btn">Tell me what brings you here</Link>
             <p className="crosslink" style={{ marginTop: "2rem" }}>

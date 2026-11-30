@@ -23,8 +23,9 @@ export default function Apply({ searchParams }) {
             Apply to work with me.
           </h1>
           <p className="lead">
-            Tell me what you want to be different and what is driving it. I read every application
-            personally. If it is a fit, I reply with a few times to talk.
+            Tell me what you want to do, learn, or change. I read every application personally.
+            If it looks like a fit, I reply with a few times to talk. Share enough to describe
+            your goal; you can keep sensitive personal details for our conversation.
           </p>
         </div>
       </Fade>

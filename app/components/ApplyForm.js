@@ -198,7 +198,7 @@ export default function ApplyForm({ defaultProgram } = {}) {
         </button>
         {status === "error" && (
           <p style={{ marginTop: "1rem", color: "var(--clay)", fontSize: "0.88rem" }}>
-            Something went wrong. Please try again or reach out directly.
+            The application could not be sent. Your answers are still here. Please try again.
           </p>
         )}
         <p style={{ marginTop: "1.25rem", fontSize: "0.78rem", color: "var(--faint)" }}>
