@@ -1,26 +1,35 @@
 import Link from "next/link";
 import Fade from "../components/Fade";
+import Testimonials from "../components/Testimonials";
+import { reviews } from "../lib/reviews";
 import { pageMeta } from "../lib/meta";
 
 export const metadata = pageMeta({
   title: "Ways to Work Together | Jon-Michael Kerestes",
   description:
-    "From a single question to a private month or in-person work in your city. Choose how much of Jon-Michael's individual attention you want.",
+    "Individual coaching, from a written answer or one-hour combat fundamentals session to ongoing remote guidance, a private month or in-person work.",
   path: "/services",
 });
 
 const SERVICES = [
   {
+    title: "One-hour combat fundamentals",
+    body:
+      "A beginner session on stance, balance and footwork. We explore how to stand, shift your weight and move while keeping a useful base, and how those principles carry across combat sports. One hour of individual instruction, adapted to your experience. We agree on the format, arrangements and fee before you begin.",
+    cta: "See the session",
+    href: "/fundamentals",
+  },
+  {
     title: "A single question, answered.",
     body:
-      "Send me one question, a problem, or a short video: a movement you want checked, a decision you are stuck on, or a plan you want a second opinion on. I study it myself and send a written response with concrete next steps. This is one paid exchange.",
+      "Send me one question, a problem, or a short video: a movement you want checked, a decision you are stuck on, or a plan you want a second opinion on. I study it myself and send a written response with concrete next steps. This is one paid exchange, with no ongoing conversation or custom plan.",
     cta: "Ask for a proposal",
     href: "/apply?program=question",
   },
   {
     title: "Ongoing remote guidance.",
     body:
-      "If you already have a practice and want an experienced eye on it, send me voice or video messages with questions as they arise. We agree how often I respond, for example weekly. We work through messages so you can use the feedback in your own practice.",
+      "If you already have a practice and want an experienced eye on it, send me voice or video messages with questions as they arise. We agree how often I respond, for example weekly. I give feedback by message. This does not include scheduled live calls or a full coaching plan.",
     cta: "Ask for a proposal",
     href: "/apply?program=remote",
   },
@@ -55,6 +64,7 @@ const SERVICES = [
 ];
 
 export default function Services() {
+  const remoteReview = reviews.filter((review) => review.author === "Scott W.");
   return (
     <>
       <section className="section-first">
@@ -94,6 +104,18 @@ export default function Services() {
           <p className="crosslink" style={{ marginTop: "1.25rem" }}>
             Not sure which fits, or what happens after you apply?{" "}
             <Link href="/questions">Read the questions people ask.</Link>
+          </p>
+        </section>
+      </Fade>
+      <Fade>
+        <section className="section">
+          <div className="measure" style={{ marginBottom: "1.5rem" }}>
+            <h2 className="h2 serif" style={{ marginBottom: "0.75rem" }}>One client&rsquo;s experience of remote coaching.</h2>
+            <p className="proof">Scott describes working with me through messages and calls in his May 2016 review.</p>
+          </div>
+          <Testimonials reviews={remoteReview} />
+          <p className="crosslink" style={{ marginTop: "1.25rem" }}>
+            <Link href="/reviews">Read more past clients&rsquo; experiences.</Link>
           </p>
         </section>
       </Fade>

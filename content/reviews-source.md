@@ -5,9 +5,20 @@ Any review not captured here verbatim must stay off the site.
 
 - Source profile: https://www.thumbtack.com/pa/pittsburgh/personal-trainers/personal-training-inspired-vitality-with-jon-michael-kerestes
 - Retrieved: 2026-11-04 (via curl of the profile HTML on this Mac)
-- Profile states 13 five-star reviews; 7 were present verbatim in the fetched page (JSON-LD + embedded review markup). The other 6 (including Scott W., May 30, 2016 and Allison M.) load via Thumbtack review pagination that the static fetch did not trigger, and no local screenshot was found. They are NOT reproduced here and must not be published until obtained verbatim.
+- Profile states 13 five-star reviews; 7 were present verbatim in the fetched page (JSON-LD + embedded review markup). Scott W.'s complete review was subsequently supplied by the owner as a Thumbtack screenshot on 2026-12-02 and transcribed below. Eight reviews are now captured. The remaining 5, including Allison M., must stay off the site until obtained verbatim.
 
 ---
+
+## Scott W. — May 30, 2016
+Source: Owner-provided Thumbtack screenshot `31569.jpg`, received 2026-12-02. The expanded review visibly identifies Scott W. and May 30, 2016. Original profile: https://www.thumbtack.com/pa/pittsburgh/personal-trainers/personal-training-inspired-vitality-with-jon-michael-kerestes
+Rating: 5 stars
+Transcription: Original wording and punctuation retained; visual line wrapping joined into one paragraph.
+
+> I am a motivated person, but I found myself in a rut. Unlike some people, my situation was not that I didn't know what to eat and what not to eat. As a vegetarian for more than 25 years, I have always known what I should eat. But, I had fallen into bad habits of eating too much of even the "right" foods and I had gained a lot of weight. I originally contacted Jon-Michael hoping that he could come stay at my home with me and whip me into shape. I live alone and I was concerned that left to my own devices, I would continue to make bad choices. Unfortunately, Jon-Michael had already accepted another in-home type of situation at the same time and he was unavailable. However, he said we could work remotely, via text e-mail and phone. Being a very "connected" person, I thought it was worth a try. My interactions with Jon-Michael were beyond my expectations. He is an incredibly kind and caring person, yet he is capable of calling out destructive habits and behaviors and re-directing one in a straight-forward and brutally honest kind of way at the same time. Speaking to Jon-Michael and hearing his voice in the audio-messages he sent to me was so beneficial, because it is in his voice and tone that one finds the power behind his thoughts and ideas. I have worked with a lot of trainers in my day and there is no doubt that Jon-Michael is a different breed. In the course of one month, Jon-Michael and I made enormous progress never actually seeing each other face to face. He was responsive, instructive, insightful, kind, supportive, brutally honest and no-nonsense all rolled up into one. Now, many months later, I am well on the road back to the old me in both the physical and the mental sense. If you are looking for an out of the ordinary experience with a personal trainer or someone to help you in some aspect of your personal life, I unqualifiedly recommend Jon-Michael. I instantly felt connected to him and it is hard for me to imagine that you wouldn't also.
+
+Homepage/services excerpt (an exact sentence from the complete review, explicitly labeled as an excerpt; full review expands in place):
+
+> In the course of one month, Jon-Michael and I made enormous progress never actually seeing each other face to face.
 
 ## Alex S. — Dec 25, 2013
 Source: https://www.thumbtack.com/pa/pittsburgh/personal-trainers/personal-training-inspired-vitality-with-jon-michael-kerestes (retrieved 2026-11-04)

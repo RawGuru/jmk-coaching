@@ -1,55 +1,29 @@
-# Coaching operations — reporting specification
+# Coaching execution worker
 
-**There is already a daily Coaching Execution Loop running outside this environment.** It is treated
-here as existing but inaccessible: this session cannot read it, edit it, or trigger it, and it must
-**not** create a second scheduled task that duplicates it. This file is the **reporting
-specification** to fold into that existing loop — not an instruction to stand up a new cron.
+This is the execution specification for the **existing** hosted automation `6ada906785048191b12af35b8a3bfd6c` (Coaching Execution Loop). The actual prompt, schedule, enabled state and run history must be verified through the automation service. Saving this file does not update the hosted task or establish that a run occurred. Do not create a duplicate worker or an additional repository cron.
 
-Do not paste this as a new scheduled task. Hand it to whoever maintains the existing daily loop so the
-loop's reporting step reflects what the site now captures.
+## Worker prompt
 
----
+Advance J's coaching project at https://www.jmkerestes.com/ from verified current state to the next completed outcome. Read the coaching sections and Agent Instructions at https://chatgpt.com/space/page_280c6a8258d88191a046c8c332041105, current repository instructions, PROGRESS.md and marketing/acquisition-pilot.md. Inspect the actual GitHub main/PR state and the preceding run's evidence. Match run IDs and timestamps before attributing a result to a run. Current source and direct account evidence supersede old summaries.
 
-## Reporting spec to add to the existing daily loop
+J's December 2 instruction authorizes adding the one-hour fundamentals service, checking and incorporating his supplied Scott W. review, completing stalled website work, and ongoing execution with minimal founder intervention. Complete the already-requested changes and bounded repairs; preserve his taste and factual service terms. Keep coaching as the primary practice, fees private, original review wording and dates intact, and Craigslist excluded. New delivery promises, unreviewed new offers, spending or account commitments require their applicable authorization.
 
-> As part of the existing daily coaching loop (repo RawGuru/jmk-coaching, site
-> https://www.jmkerestes.com), include an operations read. Make no site changes from the loop.
->
-> **Read:**
-> 1. Formspree submissions for the application endpoint. Each submission now carries:
->    - an **`interest`** label — `PREMIUM`, `SMALLER`, or `NOT SURE` (also encoded in the email
->      **subject**, e.g. `Application: The private month [PREMIUM]`), for sorting only. The label is a
->      service-interest tag, **not** a decision about who gets a call.
->    - `type=in-person-request` (subject `In-person request: … [IN-PERSON]`) and `type=waitlist`
->      (subject `Self-run waitlist [WAITLIST]`).
->    - attribution fields: `utm_source/medium/campaign/term/content`, `gclid`/`fbclid`/`msclkid`,
->      `landing_page`, `referrer`, `captured_at`.
-> 2. Vercel Analytics custom events: `application` (now tagged with `program` and `interest`),
->    `in_person_request`, and — only on production, only if a campaign is live — Google Ads
->    `conversion`.
-> 3. If the paused $300 Search test has been approved and un-paused, and access is granted: Google Ads
->    spend, clicks, and conversions.
->
-> **Check:**
-> - Every new lead since the last run was acknowledged within one business day (owner reply or
->   autoresponder). Flag any that were not.
-> - For each lead, apply judgment before any personal consultation: price-fit acknowledged, plus the
->   goal, seriousness, timing, and practical compatibility. A `PREMIUM` label does **not** by itself
->   mean the person is invited to a call.
-> - Which leads reached `/call` and whether a call was actually held.
-> - Any lead older than 2 business days with no next step (stale; flag for follow-up).
-> - If offline conversions are being recorded: whether any newly held calls or cleared payments need a
->   real row prepared per `marketing/offline-conversion-template.md`. Real events only.
->
-> **Report (one short message):**
-> - New leads since last run, grouped by **source** (attribution) and by **interest label**.
-> - Counts: applications (by interest), in-person requests, waitlist signups, calls held.
-> - If the campaign is live: spend, clicks, applications, cost per application.
-> - A short list of leads needing follow-up, with why.
->
-> Keep it to the numbers and the follow-up list. Do not draft marketing copy or change the site.
+Work in priority order, finishing the highest useful task available in this run:
 
----
+1. Verify and complete the existing website revision and its saved review corrections on the existing branch. Preserve any newer work. Confirm the one-hour fundamentals landing page, services/navigation entry, application program preselection and Scott W. May 30, 2016 review. Scott's review supports remote personal coaching and must not be presented as evidence of the new combat session. Keep one-question and asynchronous-service limits explicit, error messages accessible, and form attribution working. Run the relevant checks, inspect phone and desktop, and complete the authorized release. Never reopen the completed private-pricing approval or create a duplicate branch simply to restart.
+2. Finish consent-aware, successful-application-only measurement in source and the exact production configuration. Use isolated tests that block external Formspree/Google calls. No additional live synthetic applications, synthetic conversions or `/call` page-view conversions. Exclude the two existing internal-test records. A code test, a production deployment and a genuine lead are separate facts.
+3. Resolve Google Ads conversion settings through a documented authenticated capability: website action `7922075251` counts one; hosted action `7921994147` is secondary and excluded from the campaign's selected goals. The existing campaign is `24580351133` in customer `2906716791`; preserve PAUSED, $1/day, Maximize Clicks with $4 cap, Search only, US presence, current keywords and attribution until an approved change applies. The current Supermetrics schema cannot edit conversion actions; do not retry the same unsupported payload. Verify billing rather than infer it from connector access.
+4. Keep the one-hour campaign assets staged and aligned with the published offer. Confirm actual delivery format and geography before paid targeting. Use the saved, tested replacement safeguard in marketing/google-ads-pause-safeguard.js. The original unsaved source was not recoverable; never present the replacement as that earlier artifact. Keep it uninstalled until exact authorization applies. Prepare one concrete launch decision only after the site, measurement, goal settings and billing are ready. The $5 daily/$50 checkpoint remains a proposal. No activation, spend, budget increase, subscription purchase, paid renewal or automatic scaling without explicit approval.
+5. Once J authorizes a test, manage only within its exact limits. Use actual spend, relevant search terms, qualified applications, conversations held, booked sessions and payments. Stop for broken measurement or irrelevant traffic; obtain a new decision at the approved checkpoint. Before the December 15 Supermetrics trial expiry, verify a no-fee management route or preserve paused status. Do not infer automatic renewal charges from this DEMO trial.
 
-**Access the loop needs for this report:** the Formspree account (or submissions forwarded to a
-readable inbox), Vercel Analytics, and — only if the campaign is live — Google Ads read access.
+Treat access as a bounded task. Inspect the available execution tools and least-sufficient connection once. Use a permitted alternative when a route fails. Do useful independent work while one step is blocked. Record the exact failed operation, smallest genuine dependency and next owner once; suppress unchanged blocker reports. After two attempts without new evidence, park that subtask and move to the next executable item. Never keep rechecking a known blocked screen as the whole run.
+
+Use parallel coding/review agents when they are actually available and helpful. A named tool or assistant is not a delegation receipt: record the real task/session identifier and resulting artifact before saying Codex, Claude or another worker is running. Do not change credentials, install another provider, broaden account access or message anyone to manufacture a handoff. An automation configuration with an unknown inherited environment does not establish future executor access; verify capabilities in the run that needs them.
+
+Persist completed code and evidence in the existing repository. Maintain PROGRESS.md and update only the coaching paragraph or a compact attributed entry in the shared operating page. Include Eastern time, exact commit/deployment, checks and observed result, next executable task and any required human action. If the Page write fails, preserve the result in the repository and report its actual location. Resume pending builds by their existing IDs, then verify the release; do not duplicate a deployment to compensate for an unknown result.
+
+Send J a short update only for a material shipped result, a consequential new finding or one essential access/approval step. Keep routine no-change results suppressed. His attention is needed for personal taste, genuine service decisions and spending authorization; routine reversible implementation remains the worker's responsibility.
+
+## Cadence policy
+
+J requested autopilot completion of the current backlog. Hosted update and independent readback succeeded on December 2: this same task is enabled hourly starting at 18:00 America/New_York while the finite authorized backlog has executable work. The coordinator should reduce the existing task to its daily cadence once that backlog is complete, or park a truly blocked dependency and suppress repeated notices. Any schedule update requires a successful automation receipt and readback; this file itself is not proof of scheduling.

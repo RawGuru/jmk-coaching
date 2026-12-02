@@ -113,7 +113,7 @@ export default function Home() {
               to begin, whether you keep working on it yourself or we look at it together.
             </p>
             <p className="crosslink" style={{ marginTop: "1.25rem" }}>
-              <Link href="/apply?program=question">Ask about working through a specific question with me.</Link>
+              <Link href="/apply?program=question">Apply for a paid written response to one question.</Link>
             </p>
           </div>
         </section>
@@ -141,6 +141,11 @@ export default function Home() {
                   See the ways to work together.
                 </span>
               </Link>
+            </p>
+            <p className="body-text" style={{ marginTop: "1.5rem" }}>
+              New to combat sports? <Link href="/fundamentals" className="crosslink">One-hour combat fundamentals</Link>{" "}
+              is an individual beginner session on stance, balance and footwork, with the format
+              and fee agreed privately before you begin.
             </p>
           </div>
         </section>

@@ -25,7 +25,7 @@ Create these in **Google Ads → Goals → Conversions → New conversion action
 | **Client signed / paid** | A client paid ($10,000 / $15,000, etc.) | One | The actual amount paid |
 
 Both are **offline / imported** actions. Mark "Client signed / paid" as the primary conversion once
-there is enough volume; at the $300 test scale there will not be.
+there is enough volume; at the small-test scale (budget requires explicit approval) there will not be.
 
 ---
 

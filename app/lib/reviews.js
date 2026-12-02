@@ -1,8 +1,15 @@
 // Verbatim customer reviews from Thumbtack, copied from content/reviews-source.md.
-// Source: Thumbtack profile, retrieved 2026-11-04. Publish only this verbatim text.
-// Do NOT edit wording. Reviews not obtainable verbatim (Scott W., Allison M., +4) are intentionally absent.
+// Sources: Thumbtack profile retrieved 2026-11-04 and Scott W. screenshot supplied 2026-12-02.
+// Do NOT edit wording. Reviews not obtainable verbatim remain absent.
 
 export const reviews = [
+  {
+    "author": "Scott W.",
+    "date": "May 30, 2016",
+    "sourceUrl": "https://www.thumbtack.com/pa/pittsburgh/personal-trainers/personal-training-inspired-vitality-with-jon-michael-kerestes",
+    "excerpt": "In the course of one month, Jon-Michael and I made enormous progress never actually seeing each other face to face.",
+    "text": "I am a motivated person, but I found myself in a rut. Unlike some people, my situation was not that I didn't know what to eat and what not to eat. As a vegetarian for more than 25 years, I have always known what I should eat. But, I had fallen into bad habits of eating too much of even the \"right\" foods and I had gained a lot of weight. I originally contacted Jon-Michael hoping that he could come stay at my home with me and whip me into shape. I live alone and I was concerned that left to my own devices, I would continue to make bad choices. Unfortunately, Jon-Michael had already accepted another in-home type of situation at the same time and he was unavailable. However, he said we could work remotely, via text e-mail and phone. Being a very \"connected\" person, I thought it was worth a try. My interactions with Jon-Michael were beyond my expectations. He is an incredibly kind and caring person, yet he is capable of calling out destructive habits and behaviors and re-directing one in a straight-forward and brutally honest kind of way at the same time. Speaking to Jon-Michael and hearing his voice in the audio-messages he sent to me was so beneficial, because it is in his voice and tone that one finds the power behind his thoughts and ideas. I have worked with a lot of trainers in my day and there is no doubt that Jon-Michael is a different breed. In the course of one month, Jon-Michael and I made enormous progress never actually seeing each other face to face. He was responsive, instructive, insightful, kind, supportive, brutally honest and no-nonsense all rolled up into one. Now, many months later, I am well on the road back to the old me in both the physical and the mental sense. If you are looking for an out of the ordinary experience with a personal trainer or someone to help you in some aspect of your personal life, I unqualifiedly recommend Jon-Michael. I instantly felt connected to him and it is hard for me to imagine that you wouldn't also."
+  },
   {
     "author": "Valentin N.",
     "date": "Aug 24, 2013",
@@ -40,4 +47,4 @@ export const reviews = [
   }
 ];
 
-export const featuredAuthors = ["Rob M.", "Alex S."];
+export const featuredAuthors = ["Scott W.", "Alex S."];
