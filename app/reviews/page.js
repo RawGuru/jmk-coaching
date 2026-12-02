@@ -23,7 +23,7 @@ export default function Reviews() {
             </h1>
             <p className="lead">
               These are past clients describing their own experience, in their own words,
-              reproduced verbatim from Jon-Michael&rsquo;s public five-star reviews. They are
+              reproduced verbatim from my earlier public reviews of training and coaching. They are
               individual accounts, not a promise of what your own results will be.
             </p>
           </div>

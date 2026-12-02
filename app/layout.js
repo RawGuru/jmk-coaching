@@ -7,11 +7,11 @@ import Attribution from "./components/Attribution";
 import { SITE_URL } from "./lib/meta";
 
 const DESCRIPTION =
-  "Private coaching from a US Olympic Training Center athlete ’98–’00, ranked sixth in the country in judo. Tell him what you want to change and by when; each morning he reads the few numbers that matter and tells you what to keep, change, and watch. Four people at a time.";
+  "Individual coaching on movement, food habits, physical skill and daily life, with Jon-Michael Kerestes, a US Olympic Training Center athlete ’98–’00 and coach since 2004.";
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Jon-Michael Kerestes | Private Coaching. You Know What You Want Your Body to Be.",
+  title: "Jon-Michael Kerestes | Personal Coaching",
   description: DESCRIPTION,
 };
 

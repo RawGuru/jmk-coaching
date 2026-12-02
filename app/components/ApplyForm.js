@@ -26,6 +26,12 @@ const PROGRAMS = [
     consent: "I understand self-defense is paid individual instruction, with scope and pricing agreed before we begin.",
   },
   {
+    value: "One-hour combat fundamentals",
+    param: "fundamentals",
+    interest: "SMALLER",
+    consent: "I understand this is a paid one-hour introductory session, with the format, scope and fee agreed before we begin.",
+  },
+  {
     value: "A single question, answered",
     param: "question",
     interest: "SMALLER",
@@ -105,7 +111,12 @@ export default function ApplyForm({ defaultProgram } = {}) {
         }),
       });
       if (res.ok) {
-        track("application", { program: form.program, interest: current.interest });
+        // Optional analytics must not turn an accepted application into a retry.
+        try {
+          track("application", { program: form.program, interest: current.interest });
+        } catch {
+          // Continue to the receipt even if analytics is unavailable.
+        }
         await reportConversion(form.program);
         router.push("/call");
       } else {
@@ -196,11 +207,10 @@ export default function ApplyForm({ defaultProgram } = {}) {
         <button type="submit" className="btn" disabled={status === "sending"}>
           {status === "sending" ? "Sending..." : "Submit application"}
         </button>
-        {status === "error" && (
-          <p style={{ marginTop: "1rem", color: "var(--clay)", fontSize: "0.88rem" }}>
-            Something went wrong. Please try again or reach out directly.
-          </p>
-        )}
+        <p role="alert" aria-atomic="true"
+          style={{ marginTop: status === "error" ? "1rem" : 0, color: "var(--clay)", fontSize: "0.88rem" }}>
+          {status === "error" ? "The application could not be sent. Your answers are still here. Please try again." : ""}
+        </p>
         <p style={{ marginTop: "1.25rem", fontSize: "0.78rem", color: "var(--faint)" }}>
           I read every application personally. There is no cost and no obligation to apply, and
           nothing is charged until you decide to start.

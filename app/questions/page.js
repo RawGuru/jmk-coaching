@@ -5,7 +5,7 @@ import { pageMeta } from "../lib/meta";
 export const metadata = pageMeta({
   title: "Questions People Ask | Jon-Michael Kerestes",
   description:
-    "What happens after you apply, how remote and in-person work differ, what it costs, and who this is not for. Straight answers before you reach out.",
+    "What happens after you apply, how remote and in-person work differ, how fees are agreed, and who the coaching is for. Straight answers before you reach out.",
   path: "/questions",
 });
 
@@ -14,15 +14,15 @@ export const metadata = pageMeta({
 const QA = [
   {
     q: "What happens after I apply?",
-    a: "I read every application personally, the day it arrives. If it looks like a fit, I reply with a few proposed times for a short call about what you want, whether this format suits you, and whether I am the right person. If it is not a fit, I will tell you that too. There is no cost and no obligation to apply or to talk, and the plan is built after you decide, not on the call.",
+    a: "I read every application personally. If it looks like a fit, I reply with a few proposed times for a short call about what you want, whether this format suits you, and whether I am the right person. If it is not a fit, I will tell you that too. There is no cost and no obligation to apply or to talk, and the plan is built after you decide, not on the call.",
   },
   {
     q: "Is this remote or in person?",
     a: "Either. Remote work happens by voice and video from anywhere in the world. In-person work is arranged in your own city or where we agree to meet, and is priced separately because it uses different resources. You tell me which you want on the application, or that you are open to either.",
   },
   {
-    q: "How is this different from an app or a group program?",
-    a: "There is no app, no template, and no cohort. You work directly with me. I read your actual situation, build from it, and adjust as your body and your life change. That is the whole point: the approach follows the person in front of me, not a program decided in advance.",
+    q: "What makes the coaching individual?",
+    a: "You work directly with me. We look at what you want, what you can do now, and how the work fits your life. As we learn from your experience, I help you decide what to keep, what to change, and what to work on next.",
   },
   {
     q: "What does it cost?",
@@ -41,8 +41,8 @@ const QA = [
     a: "No. The accounts on this site are individual experiences, not promises of what yours will be. I can bring attention, experience, instruction, and direct guidance, and I will be honest with you about what I think is possible. What we reach depends on your situation and the work we do.",
   },
   {
-    q: "Who is this not for?",
-    a: "Anyone looking for the cheapest option, a quick fix, or something they can buy once and run without me. This is individual coaching with a real person’s time and attention, and it is priced that way.",
+    q: "Who might benefit from working with you?",
+    a: "If you have something you want to learn or change and would value individual instruction, feedback, or a clearer way of proceeding, there may be a useful way for us to work together. We can explore that in an initial conversation.",
   },
 ];
 
@@ -71,9 +71,9 @@ export default function Questions() {
               Straight answers, before you reach out.
             </h1>
             <p className="lead">
-              If you are deciding whether to spend real money on this, these are the things worth
-              knowing first. If your question is not here, ask it in the application and I will answer
-              it myself.
+              Here is how the work begins, what the different arrangements involve, and how we
+              decide whether to work together. You are welcome to include a question of your own
+              when you apply.
             </p>
           </div>
         </Fade>

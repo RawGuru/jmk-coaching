@@ -93,11 +93,10 @@ export default function InPersonRequestForm() {
         <button type="submit" className="btn" disabled={status === "sending"}>
           {status === "sending" ? "Sending..." : "Request in-person work"}
         </button>
-        {status === "error" && (
-          <p style={{ marginTop: "1rem", color: "var(--clay)", fontSize: "0.88rem" }}>
-            Something went wrong. Please try again or reach out directly.
-          </p>
-        )}
+        <p role="alert" aria-atomic="true"
+          style={{ marginTop: status === "error" ? "1rem" : 0, color: "var(--clay)", fontSize: "0.88rem" }}>
+          {status === "error" ? "The request could not be sent. Your answers are still here. Please try again." : ""}
+        </p>
         <p style={{ marginTop: "1.25rem", fontSize: "0.78rem", color: "var(--faint)" }}>
           A request is not a confirmed booking. I reply personally about whether it works.
         </p>

@@ -7,6 +7,9 @@
     <loc>https://www.jmkerestes.com/services</loc>
   </url>
   <url>
+    <loc>https://www.jmkerestes.com/fundamentals</loc>
+  </url>
+  <url>
     <loc>https://www.jmkerestes.com/self-defense</loc>
   </url>
   <url>
@@ -20,5 +23,8 @@
   </url>
   <url>
     <loc>https://www.jmkerestes.com/apply</loc>
+  </url>
+  <url>
+    <loc>https://www.jmkerestes.com/privacy</loc>
   </url>
 </urlset>
