@@ -7,7 +7,7 @@ import { pageMeta } from "./lib/meta";
 export const metadata = pageMeta({
   title: "Jon-Michael Kerestes | Personal Coaching on Movement, Habits, and Skill",
   description:
-    "Personal coaching on movement, food habits, physical skill, and self-defense with a US Olympic Training Center athlete ’98–’00 and Air Force Academy wrestler. The approach follows your actual situation, not a predetermined program.",
+    "Private online coaching on strength, movement and daily habits with a US Olympic Training Center athlete ’98–’00 and Air Force Academy wrestler. Find a practical next step and build from there.",
   path: "/",
 });
 
@@ -25,31 +25,31 @@ export default function Home() {
           <div className="measure">
             <Fade>
               <div className="eyebrow" style={{ letterSpacing: "0.12em", lineHeight: 1.6, marginBottom: "1.75rem" }}>
-                Personal coaching · Movement, habits and physical skill
+                {CREDENTIALS}
               </div>
             </Fade>
             <Fade delay={80}>
               <h1 className="title serif" style={{ marginBottom: "1.75rem" }}>
-                If a plan only works when you force yourself to follow it, what exactly has it solved?
+                Get stronger. Feel better. Find a way forward.
               </h1>
             </Fade>
             <Fade delay={140}>
               <p className="lead" style={{ marginBottom: "1.5rem" }}>
-                Wanting a result and wanting the life that produces it are different things. You may
-                want to become stronger, change the way you eat, learn a physical skill, or feel
-                better prepared in an unfamiliar situation.
+                When training, eating and daily habits feel overwhelming, it helps to have
+                someone in your corner. I listen closely to what you want, what you have tried,
+                and what is making it difficult.
               </p>
             </Fade>
             <Fade delay={200}>
               <p className="body-text" style={{ marginBottom: "2.25rem" }}>
-                I work with you personally. We start with what you want and what happens when you
-                try. I help you find the part that needs attention, decide what to change first,
-                and adjust the work as we learn from your experience.
+                Through private online coaching, we find a first step you can take and build from there.
+                The aim is to make progress you can sustain, whether that means getting stronger,
+                enjoying movement again, or developing daily habits that fit your life.
               </p>
             </Fade>
             <Fade delay={260}>
               <div style={{ display: "flex", flexWrap: "wrap", gap: "1.25rem", alignItems: "center" }}>
-                <Link href="/services" className="btn">Ways to work together</Link>
+                <Link href="/apply?program=not-sure" className="btn">Request a conversation</Link>
                 <a href="#useful-question" className="crosslink">
                   <span style={{ borderBottom: "1px solid var(--clay)", color: "var(--clay)" }}>
                     Try a practical exercise
@@ -57,7 +57,7 @@ export default function Home() {
                 </a>
               </div>
             </Fade>
-            <p className="proof hero-credentials">{CREDENTIALS}</p>
+            <p className="proof hero-credentials">No cost or obligation to apply. If it looks like a fit, I reply with a few times to talk. <Link href="/services" className="crosslink">See coaching options.</Link></p>
           </div>
           <img className="hero-photo" src="/jon-michael.jpg" alt="Jon-Michael Kerestes" />
         </div>
@@ -195,11 +195,11 @@ export default function Home() {
               A conversation can be the beginning.
             </h2>
             <p className="lead" style={{ marginBottom: "2.25rem" }}>
-              Tell me what you want to do, learn, or change. If working together looks promising,
-              we can discuss the right kind of help and the fee privately. There is no cost or
-              obligation to apply.
+              Tell me what you want to change and what has been getting in the way. If it looks
+              like a fit, I reply with a few times to talk. We can explore a useful next step and
+              discuss coaching and the fee privately. There is no cost or obligation to apply.
             </p>
-            <Link href="/apply?program=not-sure" className="btn">Tell me what brings you here</Link>
+            <Link href="/apply?program=not-sure" className="btn">Request a conversation</Link>
             <p className="crosslink" style={{ marginTop: "2rem" }}>
               Also: <Link href="/self-defense">self-defense, from zero.</Link>
             </p>
