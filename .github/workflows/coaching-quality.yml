@@ -1,0 +1,43 @@
+name: Coaching quality
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  isolated-acceptance:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      NEXT_PUBLIC_FORMSPREE_ENDPOINT: http://127.0.0.1:3000/__mock-application
+      NEXT_PUBLIC_BOOKING_URL: https://booking.invalid/blocked
+      VERCEL_ENV: preview
+      NEXT_TELEMETRY_DISABLED: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: node --test tests/*.test.mjs
+      - run: git diff --check
+      - run: npm run build
+      - name: Install isolated browser tooling
+        run: |
+          mkdir -p "$RUNNER_TEMP/coaching-browser"
+          npm install --prefix "$RUNNER_TEMP/coaching-browser" --no-save --package-lock=false playwright@1.56.1
+          "$RUNNER_TEMP/coaching-browser/node_modules/.bin/playwright" install --with-deps chromium
+          cp verification/intro-browser.mjs "$RUNNER_TEMP/coaching-browser/intro-browser.mjs"
+      - name: Isolated phone and desktop browser acceptance
+        run: |
+          npm run start > /tmp/jmk-coaching-server.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in $(seq 1 60); do
+            if curl --fail --silent http://127.0.0.1:3000/ > /dev/null; then break; fi
+            sleep 1
+          done
+          node "$RUNNER_TEMP/coaching-browser/intro-browser.mjs"

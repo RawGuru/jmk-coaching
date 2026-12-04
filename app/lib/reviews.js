@@ -18,6 +18,7 @@ export const reviews = [
   {
     "author": "Deborah M.",
     "date": "Mar 3, 2014",
+    "excerpt": "He was and continues to be patient, supportive, and encouraging while giving me the tools and weekly motivation to keep going, make daily small changes to feel better, do more physically, and make progress on my overall health.",
     "text": "I started working with Jon-Michael about a month and a half ago. I had been eating poorly, hardly drinking any water, and was generally lost health-wise. I had a long history of different confused attempts at weight loss that left me realizing that I needed help, someone to guide me and keep me accountable.  \r\n\r\nI called him when I was turned off by a local gym's pressure and dishonesty regarding their training program. From the start, he was interested in what my current habits were, what my goals were, and what  I was open to learning.\r\n\r\nHe was and continues to be patient, supportive, and encouraging while giving me the tools and weekly motivation to keep going, make daily small changes to feel better, do more physically, and make progress on my overall health. He has a genuine interest in helping people, and offers help regarding your daily habits (water intake, breathing), as well as nutrition and fitness counseling. Although my journey to health has only just begun, I've already noticed a difference in my body and ability, and feel nothing but optimistic and excited about the future."
   },
   {
@@ -47,4 +48,4 @@ export const reviews = [
   }
 ];
 
-export const featuredAuthors = ["Scott W.", "Alex S."];
+export const featuredAuthors = ["Scott W.", "Deborah M."];
