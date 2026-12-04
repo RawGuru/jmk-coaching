@@ -49,7 +49,7 @@ export default function Home() {
             </Fade>
             <Fade delay={260}>
               <div style={{ display: "flex", flexWrap: "wrap", gap: "1.25rem", alignItems: "center" }}>
-                <Link href="/apply?program=not-sure" className="btn">Request a conversation</Link>
+                <Link href="/apply?intro=1" className="btn">Start with one useful step</Link>
                 <a href="#useful-question" className="crosslink">
                   <span style={{ borderBottom: "1px solid var(--clay)", color: "var(--clay)" }}>
                     Try a practical exercise
@@ -57,7 +57,7 @@ export default function Home() {
                 </a>
               </div>
             </Fade>
-            <p className="proof hero-credentials">No cost or obligation to apply. If it looks like a fit, I reply with a few times to talk. <Link href="/services" className="crosslink">See coaching options.</Link></p>
+            <p className="proof hero-credentials">Try a short exercise and apply for a free five-minute video conversation. I review every request personally. <Link href="/services" className="crosslink">See coaching options.</Link></p>
           </div>
           <img className="hero-photo" src="/jon-michael.jpg" alt="Jon-Michael Kerestes" />
         </div>
@@ -195,11 +195,11 @@ export default function Home() {
               A conversation can be the beginning.
             </h2>
             <p className="lead" style={{ marginBottom: "2.25rem" }}>
-              Tell me what you want to change and what has been getting in the way. If it looks
-              like a fit, I reply with a few times to talk. We can explore a useful next step and
-              discuss coaching and the fee privately. There is no cost or obligation to apply.
+              Start with one small experiment. Tell me what happened and what you would like to change.
+              If I think a brief conversation would help, I will invite you to a free five-minute
+              video call. Any further coaching and fee are agreed privately.
             </p>
-            <Link href="/apply?program=not-sure" className="btn">Request a conversation</Link>
+            <Link href="/apply?intro=1" className="btn">Start with one useful step</Link>
             <p className="crosslink" style={{ marginTop: "2rem" }}>
               Also: <Link href="/self-defense">self-defense, from zero.</Link>
             </p>
