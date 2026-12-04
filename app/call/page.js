@@ -12,7 +12,7 @@ export const metadata = pageMeta({
 
 export default function Call({ searchParams }) {
   const intro = searchParams?.intro === "1";
-  const bookingUrl = process.env.NEXT_PUBLIC_BOOKING_URL;
+  // All calls are offered by manual invitation. This public receipt must not expose a booking URL.
   return (
     <section className="section-first">
       <CallConversion />
@@ -31,13 +31,6 @@ export default function Call({ searchParams }) {
           </p>
         </div>
       </Fade>
-      {!intro && bookingUrl && (
-        <Fade delay={120}>
-          <div className="embed">
-            <iframe src={bookingUrl} title="Book a call" allow="fullscreen" />
-          </div>
-        </Fade>
-      )}
     </section>
   );
 }

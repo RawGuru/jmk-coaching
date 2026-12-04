@@ -48,3 +48,9 @@ December 2: production build passed with 18 generated entries and only the exist
 ## Historical records
 
 Earlier implementation notes are retained in docs/archive/PROGRESS-through-20261128.md for history only. Earlier advertising assets are archived under marketing/archive/. Their public-price rules, self-defense-only targeting, $300 spending proposal, missing-access claims and reporting-only worker instructions are superseded by this file and later user corrections.
+
+## December 4 — qualification and receipt protection
+
+PR #6 (existing coaching-outcome-front-door-dec04 branch) adds outcome-led homepage copy, literal featured review excerpts, visible credentials and the founder-approved manual-review five-minute introductory conversation. The ordinary paid-service paths retain program preselection and separate paid-work consent. A source inspection of 9c4b95a found that a visitor could omit the intro query and reach an optional public booking iframe at /call if NEXT_PUBLIC_BOOKING_URL were configured. Its deployed presence is unverified; the receipt now removes that optional embed for both modes, preserving the existing invitation wording and preventing a direct-route bypass even if the old environment setting remains. No booking service or account configuration change.
+
+This change is staged, not deployed to production. Regression tests protect both receipt routes and qualification links. The isolated browser acceptance uses a baked loopback mock endpoint, blocks all external browser requests, and deliberately supplies a dummy legacy booking URL. Verify actual quality/build/Chromium results and production release separately. No live submission, synthetic conversion, ad changes, spend, or renewed sign-in request. The account-dependent conversion/goals/billing step remains parked pending the founder's instruction to resume.
