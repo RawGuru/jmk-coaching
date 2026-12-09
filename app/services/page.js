@@ -13,6 +13,13 @@ export const metadata = pageMeta({
 
 const SERVICES = [
   {
+    title: "Athletic & Martial Arts Development",
+    body:
+      "Individualized coaching in human movement, athletic performance, judo, wrestling, grappling, coordination and peaceful self-defense.",
+    cta: "See athletic development",
+    href: "/athletic-development",
+  },
+  {
     title: "One-hour combat fundamentals",
     body:
       "A beginner session on stance, balance and footwork. We explore how to stand, shift your weight and move while keeping a useful base, and how those principles carry across combat sports. One hour of individual instruction, adapted to your experience. We agree on the format, arrangements and fee before you begin.",
