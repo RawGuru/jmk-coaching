@@ -79,6 +79,18 @@ try {
       assert.equal(await paid.locator('input[name="consent"]').isChecked(),false);
       await assertNoOverflow();
     }
+    await page.getByRole("navigation").first().getByRole("link",{name:"Athletic & Martial Arts Development",exact:true}).click();
+    await page.waitForURL("**/athletic-development");
+    await page.getByRole("heading",{name:"Athletic & Martial Arts Development",exact:true}).waitFor();
+    for (const price of ["From $800/month","From $350/month per participant","From $250/month per participant"]) {
+      assert.equal(await page.getByText(price,{exact:false}).count(),1);
+    }
+    await assertNoOverflow();
+    await page.getByRole("link",{name:"Apply for Coaching",exact:true}).click();
+    await page.waitForURL("**/apply?program=athletic-development");
+    assert.equal(await page.locator('input[name="program"]:checked').inputValue(),"Athletic & Martial Arts Development");
+    assert.equal(await page.locator('input[name="consent"]').isChecked(),false);
+    await assertNoOverflow();
     assert.equal(posts.length,2);
     assert.ok(!external.some(url=>/formspree|googletagmanager|googleadservices|booking\.invalid/i.test(url)), "unexpected attempted external provider request");
     console.log("PASS",viewport.width,"homepage links, required and whitespace gates, intercepted failure/retry/success, both receipts without booking, paid preselection, no provider request");

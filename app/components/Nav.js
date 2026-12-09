@@ -6,6 +6,7 @@ export default function Nav() {
       <Link href="/" className="brand">Jon-Michael Kerestes</Link>
       <nav className="navlinks">
         <Link href="/services">Services</Link>
+        <Link href="/athletic-development">Athletic &amp; Martial Arts Development</Link>
         <Link href="/#useful-question">Practice</Link>
         <Link href="/questions">Questions</Link>
         <Link href="/apply">Apply</Link>

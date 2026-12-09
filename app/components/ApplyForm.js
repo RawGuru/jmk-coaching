@@ -50,6 +50,12 @@ const PROGRAMS = [
     consent: "I understand this is individual coaching, scoped and priced for me before we begin.",
   },
   {
+    value: "Athletic & Martial Arts Development",
+    param: "athletic-development",
+    interest: "NOT SURE",
+    consent: "I understand this is paid coaching, with the format, scope and fee agreed before we begin.",
+  },
+  {
     value: "Not sure yet",
     param: "not-sure",
     interest: "NOT SURE",
