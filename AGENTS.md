@@ -6,7 +6,7 @@ Complete a bounded authorized task and verify the actual result. Inspect current
 
 The December 2 scope includes the one-hour fundamentals offer, supplied Scott W. testimonial, completion of existing PR #5 repairs, consent-aware success-only conversion measurement, paused campaign preparation and ongoing maintenance. Preserve the overall coaching practice, quiet visual identity, real credentials, service boundaries and verbatim reviews. Major new editorial positioning or service promises need a concrete reviewable proposal.
 
-Keep all service fees private. Craigslist is permanently excluded. No ad activation, budget increase, billing change, subscription, purchase or external message without the user's applicable authorization. The proposed $5/day and $50 checkpoint are not spending authority. Preserve existing campaign 24580351133 in account 2906716791 and avoid duplicates.
+Keep all service fees private. Craigslist is permanently excluded. No ad activation, budget increase, billing change, subscription, purchase or external message without the user's applicable authorization. The December 12 search test entry in PROGRESS.md is the applicable authorization for that one test, within its exact limits, once merged to main; nothing else is authorized by it. Preserve existing campaign 24580351133 in account 2906716791 and avoid duplicates.
 
 Never send additional live synthetic applications or conversions. Use local mocks or isolated behavioral tests. Exclude the two historical internal-test@example.com records from outcomes. A /call page visit is never a lead. Google tags may load only on the production custom domain after opt-in; form answers and contact details must not be sent to advertising providers.
 

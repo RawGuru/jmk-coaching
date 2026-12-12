@@ -60,3 +60,19 @@ December 4, 09:41 Eastern: PR #6 commit d7bf5f8937219226d0b6b59294895c2f67ab0983
 ## December 9 — Athletic & Martial Arts Development
 
 J explicitly requested this page and menu item on the live coaching site with three published starting rates. This is a narrow exception to the earlier private-fees rule: do not publish prices for other services or change Ads, existing funnels, or delivery promises. The page links to the existing application with the new program preselected; this does not change the application's destination or activate any outreach or campaign.
+
+## December 12 — Search test authorization (takes effect only when this change is merged to main)
+
+Prepared by Claude in a claude.ai session on December 12, 2026 for J's approval. J merging this change is his authorization; until then nothing below applies.
+
+J authorizes one paid search test on the existing campaign 24580351133 in account 2906716791, and no other campaign changes. Set the average daily budget to $10 and an end date 30 days after the day the campaign is enabled, then enable it. Google limits a campaign's charges to its average daily budget times the days it runs in a month, so this test can bill at most about $300; the budget and end date are the cap, which holds even if management access lapses when the Supermetrics trial ends December 15. Enable only after the end date is set; if the available route cannot set it, keep the campaign paused and report that one step to J once. Keep Maximize Clicks with the $4 maximum CPC, Search only, United States presence, the six current keywords, the twelve negatives, the approved ad and the tracking suffix.
+
+Billing must be active in the account before enabling; if it is not, report that one step to J once and keep the campaign paused. The two conversion-action settings change only how Google reports conversions. Maximize Clicks bids on clicks, and applications are counted from accepted Formspree submissions and the site's own analytics, so those settings do not hold the launch; fix them whenever an authenticated Ads session is available.
+
+At about $50 spent, pause and report only if most search terms are unrelated to personal or fitness coaching, or if genuine applications are not being recorded. Otherwise continue, adding unrelated search terms as negatives at any time.
+
+Verdict, written before launch, at the end date or about $300 spent, whichever comes first. One or more applications from strangers: continue, and the worker proposes the next budget for J's yes. Zero applications from 75 or more relevant clicks: cold visitors are reaching the page without applying, so the ads stop and the next change is the page itself. Fewer than 75 relevant clicks: the test was too small to read, and the worker reports clicks, cost per click and the search terms.
+
+Assumption behind the size (Claude's estimate, not measured): if a cold search visitor applies for an expensive private service roughly once per 50 to 100 clicks, a first application costs about $100 to $400 at $2 to $4 per click, so the earlier $50 checkpoint could test traffic quality but could not test applications.
+
+Report to J at the $50 checkpoint and at the verdict only. No other spending, subscriptions, new campaigns, outreach or budget increases are authorized by this entry.
