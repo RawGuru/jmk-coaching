@@ -60,3 +60,7 @@ December 4, 09:41 Eastern: PR #6 commit d7bf5f8937219226d0b6b59294895c2f67ab0983
 ## December 9 — Athletic & Martial Arts Development
 
 J explicitly requested this page and menu item on the live coaching site with three published starting rates. This is a narrow exception to the earlier private-fees rule: do not publish prices for other services or change Ads, existing funnels, or delivery promises. The page links to the existing application with the new program preselected; this does not change the application's destination or activate any outreach or campaign.
+
+## December 28 — Coaching for Athletes and Parents
+
+J explicitly requested adding the supplied service proposal to the coaching site menu. Publish only the specified new service, including the assessment and six- and twelve-month starting prices with assessment credit; do not publish unrelated prices, financial projections or unapproved service commitments. The new page and Services card route to the existing application with the program preselected and parent/guardian guidance for minors. Existing application handling, advertising, payment and outreach remain unchanged. PR #8 concerns a separate, unapproved spending decision; do not merge it as part of this release.
