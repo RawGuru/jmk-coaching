@@ -56,6 +56,12 @@ const PROGRAMS = [
     consent: "I understand this is paid coaching, with the format, scope and fee agreed before we begin.",
   },
   {
+    value: "Coaching for Athletes and Parents",
+    param: "athletes-and-parents",
+    interest: "NOT SURE",
+    consent: "I understand this is paid coaching, with the format, scope and fee agreed before we begin.",
+  },
+  {
     value: "Not sure yet",
     param: "not-sure",
     interest: "NOT SURE",
@@ -168,6 +174,13 @@ export default function ApplyForm({ defaultProgram, intro = false } = {}) {
             </div>
           ))}
         </fieldset>
+      )}
+
+      {!intro && current.param === "athletes-and-parents" && (
+        <p className="body-text" style={{ marginBottom: "1.25rem" }}>
+          If the athlete is under 18, a parent or guardian should apply using their own name and email.
+          Please leave the child&rsquo;s identifying details and sensitive information out of the application.
+        </p>
       )}
 
       {/* name + email */}

@@ -20,6 +20,13 @@ const SERVICES = [
     href: "/athletic-development",
   },
   {
+    title: "Coaching for Athletes and Parents",
+    body:
+      "Ongoing individual guidance for athletes and their families, with attention to athletic goals, training, competition, habits, family relationships and the decisions that shape an athletic career.",
+    cta: "See coaching for athletes and parents",
+    href: "/athletes-and-parents",
+  },
+  {
     title: "One-hour combat fundamentals",
     body:
       "A beginner session on stance, balance and footwork. We explore how to stand, shift your weight and move while keeping a useful base, and how those principles carry across combat sports. One hour of individual instruction, adapted to your experience. We agree on the format, arrangements and fee before you begin.",
