@@ -109,7 +109,8 @@ try {
     await page.locator("#email").fill("parent@example.invalid");
     await page.locator("#location").fill("Pittsburgh");
     await page.locator("#start").fill("January");
-    await page.locator('input[name="format"][value="Remote"]').check();
+    await page.locator("label.chip").filter({hasText:/^Remote$/}).click();
+    assert.equal(await page.locator('input[name="format"]:checked').inputValue(),"Remote");
     await page.locator("#goal").fill("Develop consistent habits over the season");
     await page.locator('input[name="consent"]').check();
     await page.getByRole("button",{name:"Submit application",exact:true}).click();
