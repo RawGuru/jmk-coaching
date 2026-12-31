@@ -64,3 +64,7 @@ J explicitly requested this page and menu item on the live coaching site with th
 ## December 28 — Coaching for Athletes and Parents
 
 J explicitly requested adding the supplied service proposal to the coaching site menu. Publish only the specified new service, including the assessment and six- and twelve-month starting prices with assessment credit; do not publish unrelated prices, financial projections or unapproved service commitments. The new page and Services card route to the existing application with the program preselected and parent/guardian guidance for minors. Existing application handling, advertising, payment and outreach remain unchanged. PR #8 concerns a separate, unapproved spending decision; do not merge it as part of this release.
+
+## December 31: Physical Intelligence Lab
+
+J explicitly requested adding the supplied program. His follow-up questioned whether a martial arts heading would exclude people uninterested in combat sports; the Lab has its own broader menu and Services entry and links to the existing athletics specialty while retaining that service and its URL. The page describes individualized physical learning and progress for all ages, with private and small-group coaching in Pittsburgh by arrangement. No open gym, fixed hours, facility, group pricing, or new operational commitment is advertised. Route applications to the existing destination with the Lab preselected and parent or guardian guidance for minors. No advertising, payments, outreach, or changes to the separately unapproved PR #8.
