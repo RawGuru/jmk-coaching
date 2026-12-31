@@ -50,6 +50,12 @@ const PROGRAMS = [
     consent: "I understand this is individual coaching, scoped and priced for me before we begin.",
   },
   {
+    value: "Physical Development",
+    param: "physical-development",
+    interest: "NOT SURE",
+    consent: "I understand this is paid coaching, with the format, scope and fee agreed before we begin.",
+  },
+  {
     value: "Athletic & Martial Arts Development",
     param: "athletic-development",
     interest: "NOT SURE",
@@ -176,9 +182,9 @@ export default function ApplyForm({ defaultProgram, intro = false } = {}) {
         </fieldset>
       )}
 
-      {!intro && current.param === "athletes-and-parents" && (
+      {!intro && ["athletes-and-parents", "physical-development"].includes(current.param) && (
         <p className="body-text" style={{ marginBottom: "1.25rem" }}>
-          If the athlete is under 18, a parent or guardian should apply using their own name and email.
+          If the participant is under 18, a parent or guardian should apply using their own name and email.
           Please leave the child&rsquo;s identifying details and sensitive information out of the application.
         </p>
       )}

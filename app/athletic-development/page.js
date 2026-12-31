@@ -21,6 +21,10 @@ export default function AthleticDevelopment() {
               Individualized coaching in human movement, athletic performance, judo, wrestling, grappling, coordination and peaceful self-defense.
             </p>
             <p className="body-text">Available to children, adults, families and competitive athletes.</p>
+            <p className="crosslink" style={{ marginTop: "1.25rem" }}>
+              Looking for broader physical skill development?{" "}
+              <Link href="/physical-development">Explore Physical Development.</Link>
+            </p>
           </div>
         </Fade>
       </section>

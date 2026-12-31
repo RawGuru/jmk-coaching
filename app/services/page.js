@@ -13,6 +13,13 @@ export const metadata = pageMeta({
 
 const SERVICES = [
   {
+    title: "Physical Development",
+    body:
+      "Learn new physical skills, discover what you can already do and track your progress. Personalized learning in movement, strength, balance and coordination for children, teenagers and adults of all abilities.",
+    cta: "See physical development",
+    href: "/physical-development",
+  },
+  {
     title: "Athletic & Martial Arts Development",
     body:
       "Individualized coaching in human movement, athletic performance, judo, wrestling, grappling, coordination and peaceful self-defense.",
