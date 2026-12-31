@@ -23,7 +23,7 @@ export default function AthleticDevelopment() {
             <p className="body-text">Available to children, adults, families and competitive athletes.</p>
             <p className="crosslink" style={{ marginTop: "1.25rem" }}>
               Looking for broader physical skill development?{" "}
-              <Link href="/physical-intelligence-lab">Explore Physical Intelligence Lab.</Link>
+              <Link href="/physical-development">Explore Physical Development.</Link>
             </p>
           </div>
         </Fade>

@@ -79,7 +79,9 @@ try {
       assert.equal(await paid.locator('input[name="consent"]').isChecked(),false);
       await assertNoOverflow();
     }
-    await page.getByRole("navigation").first().getByRole("link",{name:"Athletic & Martial Arts Development",exact:true}).click();
+    await page.getByRole("navigation").first().getByRole("link",{name:"Physical Development",exact:true}).click();
+    await page.waitForURL("**/physical-development");
+    await page.getByRole("link",{name:"Athletic & Martial Arts Development.",exact:true}).click();
     await page.waitForURL("**/athletic-development");
     await page.getByRole("heading",{name:"Athletic & Martial Arts Development",exact:true}).waitFor();
     for (const price of ["From $800/month","From $350/month per participant","From $250/month per participant"]) {
@@ -127,17 +129,17 @@ try {
     await assertNoOverflow();
     assert.equal(posts.length,3);
     // The Lab is independently visible to someone who is not seeking martial arts.
-    await page.getByRole("navigation").first().getByRole("link",{name:"Physical Intelligence Lab",exact:true}).click();
-    await page.waitForURL("**/physical-intelligence-lab");
-    await page.getByRole("heading",{name:"Physical Intelligence Lab",exact:true}).waitFor();
-    await page.getByText("Learn more. Move better. Discover what you can do.",{exact:true}).waitFor();
+    await page.getByRole("navigation").first().getByRole("link",{name:"Physical Development",exact:true}).click();
+    await page.waitForURL("**/physical-development");
+    await page.getByRole("heading",{name:"Physical Development",exact:true}).waitFor();
+    await page.getByText("Learn new physical skills and become more capable throughout life.",{exact:true}).waitFor();
     await page.getByText(/No athletic background or interest in competitive sports is necessary/).waitFor();
     await page.getByText(/Martial arts and grappling are optional/).waitFor();
     await page.getByRole("link",{name:"Athletic & Martial Arts Development.",exact:true}).waitFor();
     await assertNoOverflow();
-    await page.getByRole("link",{name:"Apply for the Lab",exact:true}).click();
-    await page.waitForURL("**/apply?program=physical-intelligence-lab");
-    assert.equal(await page.locator('input[name="program"]:checked').inputValue(),"Physical Intelligence Lab");
+    await page.getByRole("link",{name:"Apply for Physical Development",exact:true}).click();
+    await page.waitForURL("**/apply?program=physical-development");
+    assert.equal(await page.locator('input[name="program"]:checked').inputValue(),"Physical Development");
     assert.equal(await page.locator('input[name="consent"]').isChecked(),false);
     await page.getByText(/a parent or guardian should apply using their own name and email/).waitFor();
     await assertNoOverflow();
@@ -152,17 +154,17 @@ try {
     await page.getByRole("button",{name:"Submit application",exact:true}).click();
     await page.waitForURL("**/call");
     assert.equal(posts.length,4);
-    assert.equal(posts[3].program,"Physical Intelligence Lab");
-    assert.equal(posts[3]._subject,"Application: Physical Intelligence Lab [NOT SURE]");
+    assert.equal(posts[3].program,"Physical Development");
+    assert.equal(posts[3]._subject,"Application: Physical Development [NOT SURE]");
     assert.equal(posts[3].intro_request,undefined);
     await page.goto(base+"/services");
-    await page.getByRole("heading",{name:"Physical Intelligence Lab",exact:true}).waitFor();
-    await page.getByRole("link",{name:"Explore the Lab",exact:true}).click();
-    await page.waitForURL("**/physical-intelligence-lab");
+    await page.getByRole("heading",{name:"Physical Development",exact:true}).waitFor();
+    await page.getByRole("link",{name:"See physical development",exact:true}).click();
+    await page.waitForURL("**/physical-development");
     await assertNoOverflow();
     await page.goto(base+"/athletic-development");
-    await page.getByRole("link",{name:"Explore Physical Intelligence Lab.",exact:true}).click();
-    await page.waitForURL("**/physical-intelligence-lab");
+    await page.getByRole("link",{name:"Explore Physical Development.",exact:true}).click();
+    await page.waitForURL("**/physical-development");
     assert.equal(posts.length,4);
     assert.ok(!external.some(url=>/formspree|googletagmanager|googleadservices|booking\.invalid/i.test(url)), "unexpected attempted external provider request");
     console.log("PASS",viewport.width,"homepage links, required and whitespace gates, intercepted failure/retry/success, both receipts without booking, paid preselection, no provider request");

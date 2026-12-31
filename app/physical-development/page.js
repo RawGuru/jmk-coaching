@@ -3,19 +3,19 @@ import Fade from "../components/Fade";
 import { pageMeta } from "../lib/meta";
 
 export const metadata = pageMeta({
-  title: "Physical Intelligence Lab | Jon-Michael Kerestes",
+  title: "Physical Development | Jon-Michael Kerestes",
   description: "Personalized physical learning for children, teenagers and adults. Build strength, balance, coordination and confidence, learn new skills and track your progress in Pittsburgh.",
-  path: "/physical-intelligence-lab",
+  path: "/physical-development",
 });
 
-export default function PhysicalIntelligenceLab() {
+export default function PhysicalDevelopment() {
   return (
     <>
       <section className="section-first">
         <Fade>
           <div className="measure">
-            <h1 className="title serif" style={{ marginBottom: "1.5rem" }}>Physical Intelligence Lab</h1>
-            <p className="lead" style={{ marginBottom: "1.25rem" }}>Learn more. Move better. Discover what you can do.</p>
+            <h1 className="title serif" style={{ marginBottom: "1.5rem" }}>Physical Development</h1>
+            <p className="lead" style={{ marginBottom: "1.25rem" }}>Learn new physical skills and become more capable throughout life.</p>
             <p className="body-text" style={{ marginBottom: "1rem" }}>
               A personalized program for children, teenagers and adults to develop strength, balance, coordination, movement skills and physical confidence.
               I want to understand what you would like to be able to do, why it matters to you, and how we can recognize progress together.
@@ -64,7 +64,7 @@ export default function PhysicalIntelligenceLab() {
               If the participant is under 18, a parent or guardian should apply using their own name and email.
               There is no charge to apply.
             </p>
-            <Link className="btn" href="/apply?program=physical-intelligence-lab">Apply for the Lab</Link>
+            <Link className="btn" href="/apply?program=physical-development">Apply for Physical Development</Link>
           </div>
         </section>
       </Fade>

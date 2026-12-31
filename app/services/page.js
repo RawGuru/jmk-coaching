@@ -13,11 +13,11 @@ export const metadata = pageMeta({
 
 const SERVICES = [
   {
-    title: "Physical Intelligence Lab",
+    title: "Physical Development",
     body:
       "Learn new physical skills, discover what you can already do and track your progress. Personalized learning in movement, strength, balance and coordination for children, teenagers and adults of all abilities.",
-    cta: "Explore the Lab",
-    href: "/physical-intelligence-lab",
+    cta: "See physical development",
+    href: "/physical-development",
   },
   {
     title: "Athletic & Martial Arts Development",
